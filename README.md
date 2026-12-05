@@ -5,7 +5,7 @@ Expected graduation: **May 2027** · Open to internships and job opportunities.
 
 I build software and engineering projects across web development, artificial intelligence, machine learning, computer vision, and embedded systems. My work includes independent applications, collaborative academic research, and hardware–software prototypes.
 
-[Portfolio](https://pologram1.github.io/POLO-TECH/) · [Résumé (PDF)](https://pologram1.github.io/POLO-TECH/Resume_Miguel_De_Jesus.pdf) · [LinkedIn](https://www.linkedin.com/in/miguel-de-jesus-118569241) · [Email](mailto:themiguel10101@gmail.com)
+[Portfolio](https://pologram1.github.io/POLO-TECH/) · [Resume](https://pologram1.github.io/POLO-TECH/Resume_Miguel_De_Jesus.pdf) · [LinkedIn](https://www.linkedin.com/in/miguel-de-jesus-118569241) · [Email](mailto:themiguel10101@gmail.com)
 
 ## Projects
 
